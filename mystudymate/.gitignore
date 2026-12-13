@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (NEVER commit API keys)
+.env
+*.env
+!.env.example
+
+# Production builds & logs
+build/
+dist/
+npm-debug.log*
+.DS_Store
